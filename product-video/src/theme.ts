@@ -1,0 +1,35 @@
+export const THEME = {
+  colors: {
+    bgDark: "#071812",
+    bgDeep: "#0B241B",
+    bgLight: "#F5FAF8",
+    surfaceLight: "#FFFFFF",
+    surfaceDark: "#102C22",
+    surfaceBorderLight: "rgba(15, 23, 42, 0.10)",
+    surfaceBorderDark: "rgba(52, 211, 153, 0.22)",
+    emerald: "#10B981",
+    emeraldBright: "#34D399",
+    emeraldDeep: "#047857",
+    amber: "#F59E0B",
+    inkDark: "#0F172A",
+    inkMuted: "#475569",
+    inkLight: "#F8FAFC",
+    inkLightMuted: "#94A3B8",
+    danger: "#EF4444",
+  },
+  fonts: {
+    display: "'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif",
+    body: "'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif",
+    mono: "'JetBrains Mono', 'Cascadia Code', monospace",
+  },
+  spacing: {
+    safeX: 84,
+    safeY: 64,
+    cardRadius: 24,
+  },
+  springs: {
+    snappy: { damping: 20, stiffness: 210, mass: 0.8 },
+    smooth: { damping: 24, stiffness: 120, mass: 1 },
+    bouncy: { damping: 14, stiffness: 180, mass: 0.85 },
+  },
+} as const;

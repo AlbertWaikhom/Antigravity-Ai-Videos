@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg"
+     xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+     width="220" height="260" viewBox="0 0 220 260">
+
+      <g inkscape:groupmode="layer" inkscape:label="torso" id="torso">
+        <path d="M 46 66 Q 110 46 174 66 L 184 246 L 36 246 Z" fill="#F7FAF8" stroke="#0E9373" stroke-width="3"/>
+        <path d="M 88 58 L 110 88 L 132 58" fill="none" stroke="#0E9373" stroke-width="3.5" stroke-linecap="round"/>
+      </g>
+    
+</svg>

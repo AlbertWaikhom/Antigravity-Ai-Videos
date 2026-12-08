@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="320" viewBox="0 0 240 320">
+  <rect x="76" y="210" width="88" height="102" rx="10" fill="#172026" stroke="#101518" stroke-width="2.8"/>
+  <path d="M 52 62 Q 120 44 188 62 L 180 218 Q 120 226 60 218 Z" fill="#24425C" stroke="#10171D" stroke-width="3"/>
+  <path d="M 92 56 L 120 84 L 148 56" fill="#325A7B" stroke="#10171D" stroke-width="2.4"/>
+  <!-- Headphones around neck -->
+  <path d="M 90 66 Q 120 96 150 66" fill="none" stroke="#182226" stroke-width="8" stroke-linecap="round"/>
+  <rect x="82" y="64" width="14" height="22" rx="6" fill="#0E9373" stroke="#10171D" stroke-width="2"/>
+  <rect x="144" y="64" width="14" height="22" rx="6" fill="#0E9373" stroke="#10171D" stroke-width="2"/>
+</svg>

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+     width="180" height="190" viewBox="0 0 180 190">
+  <defs>
+    <linearGradient id="skinDes" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F0BA92"/>
+      <stop offset="100%" stop-color="#DA9C72"/>
+    </linearGradient>
+  </defs>
+  <!-- Back hair volume -->
+  <path d="M 32 76 Q 24 128 46 156 L 134 156 Q 156 128 148 76 Q 140 24 90 22 Q 40 24 32 76 Z"
+        fill="#161A19" stroke="#101312" stroke-width="2.6"/>
+  <!-- Neck -->
+  <rect x="74" y="128" width="32" height="44" rx="13" fill="#D5956B" stroke="#141A18" stroke-width="2.8"/>
+  <!-- Gold hoop earrings -->
+  <circle cx="43" cy="108" r="6.5" fill="none" stroke="#F4C754" stroke-width="3"/>
+  <circle cx="137" cy="108" r="6.5" fill="none" stroke="#F4C754" stroke-width="3"/>
+  <!-- Face -->
+  <path d="M 46 70 Q 46 34 90 34 Q 134 34 134 70 L 132 106 Q 128 140 90 144 Q 52 140 48 106 Z"
+        fill="url(#skinDes)" stroke="#141A18" stroke-width="3"/>
+  <!-- Front hair bangs & waves -->
+  <path d="M 42 74 Q 44 26 92 26 Q 138 26 138 74 Q 122 50 96 46 Q 68 48 42 74 Z"
+        fill="#1B201E" stroke="#101312" stroke-width="2.5"/>
+  <path d="M 56 36 Q 88 26 120 36" fill="none" stroke="#394440" stroke-width="3" stroke-linecap="round"/>
+  <!-- Nose -->
+  <path d="M 90 82 Q 94 94 89 101" fill="none" stroke="#AD6E48" stroke-width="2.6" stroke-linecap="round"/>
+  <!-- Soft cheek blush -->
+  <ellipse cx="59" cy="104" rx="8" ry="4.5" fill="#E87D6C" opacity="0.28"/>
+  <ellipse cx="121" cy="104" rx="8" ry="4.5" fill="#E87D6C" opacity="0.28"/>
+</svg>

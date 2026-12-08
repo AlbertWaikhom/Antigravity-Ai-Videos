@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg"
+     xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+     width="220" height="320" viewBox="0 0 220 320">
+
+  <g inkscape:groupmode="layer" inkscape:label="legs" id="legs">
+    <rect x="68" y="216" width="32" height="94" rx="12" fill="#131F1B"/>
+    <rect x="118" y="216" width="32" height="94" rx="12" fill="#22332D"/>
+  </g>
+  <g inkscape:groupmode="layer" inkscape:label="jacket" id="jacket">
+    <path d="M 52 72 Q 110 54 168 72 L 176 226 L 44 226 Z" fill="#0E9373" stroke="#085C48" stroke-width="2.5"/>
+    <path d="M 94 70 L 126 70 L 118 226 L 102 226 Z" fill="#F7FAF8"/>
+    <path d="M 60 80 L 160 198" stroke="#131F1B" stroke-width="7" stroke-linecap="round" opacity="0.75"/>
+  </g>
+
+</svg>

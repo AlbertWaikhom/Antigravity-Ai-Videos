@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg"
+     xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+     width="240" height="180" viewBox="0 0 240 180">
+
+  <g inkscape:groupmode="layer" inkscape:label="pad" id="pad">
+    <rect x="10" y="10" width="220" height="160" rx="12" fill="#F7FAF8" stroke="#085C48" stroke-width="3"/>
+    <rect x="24" y="24" width="192" height="132" rx="6" fill="none" stroke="#CBD5E1" stroke-width="1.5"/>
+    <circle cx="120" cy="74" r="24" fill="#0E9373" opacity="0.25" stroke="#0E9373" stroke-width="2.5"/>
+    <path d="M 108 80 Q 120 52 134 68 Q 124 88 108 80 Z" fill="#0E9373"/>
+    <line x1="68" y1="114" x2="172" y2="114" stroke="#131F1B" stroke-width="4" stroke-linecap="round"/>
+    <line x1="86" y1="130" x2="154" y2="130" stroke="#0E9373" stroke-width="3" stroke-linecap="round"/>
+  </g>
+
+</svg>

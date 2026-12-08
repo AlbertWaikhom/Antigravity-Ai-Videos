@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+     width="140" height="64" viewBox="0 0 140 64">
+  <g inkscape:groupmode="layer" inkscape:label="rolled_cuff_arm">
+    <path d="M 8 18 L 46 16 L 46 46 L 8 44 Q 0 31 8 18 Z" fill="#F07353" stroke="#1A201E" stroke-width="2.8"/>
+    <rect x="42" y="14" width="14" height="34" rx="5" fill="#F78F73" stroke="#1A201E" stroke-width="2.6"/>
+    <path d="M 56 20 L 104 22 Q 112 31 104 42 L 56 43 Z" fill="#D5956B" stroke="#1A201E" stroke-width="2.6"/>
+    <!-- Watch / wrist cuff -->
+    <rect x="92" y="21" width="9" height="22" rx="2" fill="#232B28" stroke="#1A201E" stroke-width="1.8"/>
+    <!-- Expressive hand -->
+    <path d="M 103 20 Q 126 16 132 28 Q 134 42 118 45 L 102 43 Z" fill="#DEA076" stroke="#1A201E" stroke-width="2.6"/>
+    <path d="M 114 28 L 128 28 M 114 35 L 127 35" stroke="#9B613E" stroke-width="1.8" stroke-linecap="round"/>
+  </g>
+</svg>

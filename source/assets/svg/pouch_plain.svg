@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg"
+     xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+     width="260" height="340" viewBox="0 0 260 340">
+
+  <g inkscape:groupmode="layer" inkscape:label="pouch-shadow" id="pouch-shadow">
+    <ellipse cx="130" cy="322" rx="82" ry="12" fill="#000000" opacity="0.22"/>
+  </g>
+  <g inkscape:groupmode="layer" inkscape:label="pouch-body" id="pouch-body">
+    <path d="M 48 48 L 212 48 L 228 296 Q 229 318 205 320 L 55 320 Q 31 318 32 296 Z" fill="#C99A63" stroke="#A57845" stroke-width="3"/>
+    <path d="M 130 48 L 212 48 L 228 296 Q 229 318 205 320 L 130 320 Z" fill="#A57845" opacity="0.22"/>
+    <path d="M 55 320 Q 130 302 205 320 Z" fill="#A57845" opacity="0.35"/>
+  </g>
+  <g inkscape:groupmode="layer" inkscape:label="pouch-seal-flap" id="pouch-seal-flap">
+    <rect x="46" y="24" width="168" height="32" rx="6" fill="#DDB686" stroke="#A57845" stroke-width="3"/>
+    <line x1="56" y1="42" x2="204" y2="42" stroke="#A57845" stroke-width="2.5" stroke-dasharray="6,4"/>
+    <circle cx="58" cy="33" r="3" fill="#A57845"/>
+    <circle cx="202" cy="33" r="3" fill="#A57845"/>
+  </g>
+  <g inkscape:groupmode="layer" inkscape:label="pouch-blank-tag" id="pouch-blank-tag">
+    <rect x="74" y="135" width="112" height="72" rx="6" fill="#EDE8DF" opacity="0.65" stroke="#A57845" stroke-width="1.5" stroke-dasharray="4,4"/>
+  </g>
+
+</svg>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg"
+     xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+     width="90" height="30" viewBox="0 0 90 30">
+
+  <g inkscape:groupmode="layer" inkscape:label="eyes" id="eyes">
+    <circle cx="24" cy="15" r="5" fill="#131F1B"/>
+    <circle cx="62" cy="15" r="5" fill="#131F1B"/>
+    <circle cx="25.5" cy="13.5" r="1.5" fill="#FFFFFF"/>
+    <circle cx="63.5" cy="13.5" r="1.5" fill="#FFFFFF"/>
+  </g>
+
+</svg>

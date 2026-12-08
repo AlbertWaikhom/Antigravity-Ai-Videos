@@ -1,0 +1,14 @@
+# Dependencies & Build Outputs
+node_modules/
+source/node_modules/
+source/output/
+.hyperframes/
+source/hyperframes-3min/.hyperframes/
+dist/
+
+# Tooling Caches & Logs
+.code-review-graph/
+*.log
+_test_*
+.DS_Store
+Thumbs.db

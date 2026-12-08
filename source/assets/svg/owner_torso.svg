@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg"
+     xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+     width="240" height="320" viewBox="0 0 240 320">
+
+  <g inkscape:groupmode="layer" inkscape:label="legs" id="legs">
+    <rect x="78" y="220" width="34" height="90" rx="12" fill="#131F1B"/>
+    <rect x="128" y="220" width="34" height="90" rx="12" fill="#22332D"/>
+  </g>
+  <g inkscape:groupmode="layer" inkscape:label="shirt" id="shirt">
+    <path d="M 62 72 Q 120 56 178 72 L 188 228 L 52 228 Z" fill="#F7FAF8" stroke="#CBD5E1" stroke-width="2"/>
+  </g>
+  <g inkscape:groupmode="layer" inkscape:label="apron" id="apron">
+    <path d="M 78 96 L 162 96 L 176 248 Q 120 258 64 248 Z" fill="#085C48" stroke="#2EE5A2" stroke-width="2" stroke-opacity="0.5"/>
+    <path d="M 86 72 L 86 96 M 154 72 L 154 96" stroke="#085C48" stroke-width="8" stroke-linecap="round"/>
+    <rect x="92" y="158" width="56" height="44" rx="6" fill="#0E9373" opacity="0.65"/>
+  </g>
+
+</svg>

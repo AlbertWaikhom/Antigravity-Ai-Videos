@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg"
+     xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+     width="130" height="60" viewBox="0 0 130 60">
+
+  <g inkscape:groupmode="layer" inkscape:label="arm" id="arm">
+    <rect x="10" y="16" width="84" height="26" rx="13" fill="#F7FAF8" stroke="#CBD5E1" stroke-width="2"/>
+    <circle cx="102" cy="29" r="14" fill="#D89B6E"/>
+  </g>
+
+</svg>

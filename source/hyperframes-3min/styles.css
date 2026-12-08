@@ -1,0 +1,263 @@
+/* Creative Vasishtha — 3-Minute Brand Film (HyperFrames 3D Motion Graphic Edition) */
+:root {
+  --emerald: #0E9373;
+  --emerald-bright: #2EE5A2;
+  --emerald-deep: #074A39;
+  --charcoal: #0B1411;
+  --charcoal-card: #12211C;
+  --paper: #F7FAF8;
+  --kraft: #DFC8A6;
+  --coral: #E56444;
+  --ink-dark: #10201A;
+  --font-display: "Segoe UI", system-ui, -apple-system, sans-serif;
+  --font-serif: Georgia, "Times New Roman", serif;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html, body {
+  width: 1920px;
+  height: 1080px;
+  overflow: hidden;
+  background: var(--charcoal);
+  font-family: var(--font-display);
+  color: var(--paper);
+  -webkit-font-smoothing: antialiased;
+}
+
+#root {
+  position: relative;
+  width: 1920px;
+  height: 1080px;
+  overflow: hidden;
+  background: radial-gradient(circle at 25% 20%, #143227 0%, #091310 68%);
+}
+
+/* Volumetric ambient background layer (inspired by SaaS 3D UI aesthetic) */
+.bg-stage {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  overflow: hidden;
+}
+
+.orb {
+  position: absolute;
+  border-radius: 999px;
+  filter: blur(64px);
+  opacity: 0.45;
+  will-change: transform;
+}
+.orb-1 {
+  width: 640px; height: 640px;
+  left: -120px; top: -140px;
+  background: radial-gradient(circle, rgba(46, 229, 162, 0.48), rgba(14, 147, 115, 0.08) 70%);
+}
+.orb-2 {
+  width: 760px; height: 760px;
+  right: -180px; bottom: -200px;
+  background: radial-gradient(circle, rgba(14, 147, 115, 0.55), rgba(7, 74, 57, 0.05) 72%);
+}
+.orb-3 {
+  width: 480px; height: 480px;
+  left: 720px; top: 300px;
+  background: radial-gradient(circle, rgba(232, 106, 74, 0.22), rgba(46, 229, 162, 0.05) 70%);
+}
+
+.grid-subtle {
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(rgba(46, 229, 162, 0.04) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(46, 229, 162, 0.04) 1px, transparent 1px);
+  background-size: 64px 64px;
+}
+
+/* Shared Scene Layer */
+.scene {
+  position: absolute;
+  inset: 0;
+  width: 1920px;
+  height: 1080px;
+  overflow: hidden;
+  perspective: 1500px;
+  transform-style: preserve-3d;
+}
+
+.stage-3d {
+  position: absolute;
+  inset: 0;
+  transform-style: preserve-3d;
+  will-change: transform, opacity;
+}
+
+/* Studio tabletop */
+.desk-surface {
+  position: absolute;
+  left: -60px; right: -60px; bottom: -40px; height: 340px;
+  background: linear-gradient(180deg, #3A291E 0%, #241811 45%, #160F0B 100%);
+  border-top: 4px solid rgba(255, 220, 175, 0.22);
+  box-shadow: 0 -24px 60px rgba(0,0,0,0.65);
+}
+
+/* 2D Character Rig Parts */
+.char-rig {
+  position: absolute;
+  transform-origin: center bottom;
+  will-change: transform, opacity;
+}
+.char-part {
+  position: absolute;
+  transform-origin: center center;
+  will-change: transform, opacity;
+}
+.arm-pivot {
+  position: absolute;
+  transform-origin: 18px 29px;
+  will-change: transform;
+}
+
+/* Glass & 3D SaaS Cards */
+.glass-panel {
+  background: rgba(16, 33, 27, 0.84);
+  border: 1.5px solid rgba(46, 229, 162, 0.28);
+  border-radius: 26px;
+  box-shadow:
+    0 32px 72px rgba(0, 0, 0, 0.55),
+    inset 0 1px 0 rgba(255, 255, 255, 0.14);
+}
+
+.light-panel {
+  background: #F7FAF8;
+  color: #10201A;
+  border-radius: 26px;
+  border: 1.5px solid rgba(14, 147, 115, 0.24);
+  box-shadow: 0 32px 75px rgba(0, 0, 0, 0.45);
+}
+
+.badge-emerald {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 18px;
+  border-radius: 999px;
+  font-size: 16px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  background: rgba(14, 147, 115, 0.22);
+  border: 1px solid rgba(46, 229, 162, 0.48);
+  color: var(--emerald-bright);
+}
+
+.concept-tag {
+  position: absolute;
+  padding: 7px 16px;
+  border-radius: 999px;
+  font-size: 15px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  background: rgba(11, 20, 17, 0.88);
+  border: 1px solid rgba(46, 229, 162, 0.4);
+  color: #B4F4D8;
+  z-index: 30;
+}
+
+/* Glossy 3D Pointer Cursor + Ripple (Reference Video Style) */
+#global-cursor {
+  position: absolute;
+  left: 0; top: 0;
+  width: 64px; height: 64px;
+  pointer-events: none;
+  z-index: 90;
+  opacity: 0;
+  filter: drop-shadow(0 10px 18px rgba(4, 12, 10, 0.65));
+  will-change: transform, opacity;
+}
+
+#cursor-ripple {
+  position: absolute;
+  left: 0; top: 0;
+  width: 96px; height: 96px;
+  margin-left: -48px; margin-top: -48px;
+  border-radius: 999px;
+  border: 4px solid #2EE5A2;
+  background: rgba(46, 229, 162, 0.16);
+  pointer-events: none;
+  z-index: 88;
+  opacity: 0;
+  will-change: transform, opacity;
+}
+
+/* Browser Frame */
+.browser-win {
+  position: absolute;
+  width: 1560px; height: 890px;
+  left: 180px; top: 76px;
+  border-radius: 22px;
+  overflow: hidden;
+  background: #0D1714;
+  border: 2px solid rgba(46, 229, 162, 0.34);
+  box-shadow: 0 42px 100px rgba(0, 0, 0, 0.68);
+  transform-style: preserve-3d;
+}
+.browser-chrome {
+  height: 46px;
+  background: #13231D;
+  border-bottom: 1px solid rgba(46, 229, 162, 0.18);
+  display: flex;
+  align-items: center;
+  padding: 0 20px;
+  gap: 10px;
+}
+.chrome-dot { width: 13px; height: 13px; border-radius: 50%; }
+.chrome-url {
+  margin-left: 24px;
+  padding: 5px 22px;
+  border-radius: 999px;
+  background: rgba(7, 16, 13, 0.85);
+  border: 1px solid rgba(46, 229, 162, 0.22);
+  font-size: 16px;
+  font-weight: 600;
+  color: #D2EDE2;
+}
+.browser-body {
+  position: relative;
+  width: 100%;
+  height: calc(100% - 46px);
+  overflow: hidden;
+  background: #0E1A16;
+}
+
+/* Global Caption Pill Pool (seek-deterministic across parallel workers) */
+.caption-pill {
+  position: absolute;
+  left: 50%;
+  bottom: 24px;
+  transform: translateX(-50%);
+  max-width: 1120px;
+  padding: 13px 28px;
+  border-radius: 16px;
+  background: rgba(8, 17, 14, 0.90);
+  border: 1px solid rgba(46, 229, 162, 0.36);
+  box-shadow: 0 14px 36px rgba(0, 0, 0, 0.55);
+  text-align: center;
+  z-index: 95;
+  opacity: 0;
+  visibility: hidden;
+  font-size: 27px;
+  line-height: 1.32;
+  font-weight: 600;
+  color: #F7FAF8;
+  white-space: pre-line;
+  letter-spacing: -0.01em;
+}
+.caption-pill.top-pos {
+  bottom: auto;
+  top: 22px;
+}

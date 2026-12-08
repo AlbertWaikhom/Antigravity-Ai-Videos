@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="420" viewBox="0 0 320 420">
+  <defs>
+    <linearGradient id="kraft2d" x1="0" y1="0" x2="1" y2="0.8">
+      <stop offset="0%" stop-color="#E7D8C2"/>
+      <stop offset="55%" stop-color="#D7C3A5"/>
+      <stop offset="100%" stop-color="#BEA582"/>
+    </linearGradient>
+  </defs>
+  <ellipse cx="160" cy="396" rx="116" ry="14" fill="#0B1411" opacity="0.28"/>
+  <path d="M 48 30 L 272 30 L 286 382 Q 160 400 34 382 Z"
+        fill="url(#kraft2d)" stroke="#2E261D" stroke-width="3" stroke-linejoin="round"/>
+  <!-- Top zip seal & tear notches -->
+  <line x1="50" y1="68" x2="270" y2="68" stroke="#9B8263" stroke-width="2.5" stroke-dasharray="6,4"/>
+  <line x1="51" y1="80" x2="269" y2="80" stroke="#856E52" stroke-width="2"/>
+  <path d="M 38 358 Q 160 374 282 358" fill="none" stroke="#9B8263" stroke-width="2" opacity="0.65"/>
+  <!-- Subtle blank light catch -->
+  <polygon points="78,96 144,96 116,356 64,354" fill="#FFFFFF" opacity="0.16"/>
+</svg>

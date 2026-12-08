@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+     width="250" height="330" viewBox="0 0 250 330">
+  <defs>
+    <linearGradient id="tealShirt" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#19B58F"/>
+      <stop offset="55%" stop-color="#0E9373"/>
+      <stop offset="100%" stop-color="#076A52"/>
+    </linearGradient>
+  </defs>
+  <g inkscape:groupmode="layer" inkscape:label="trousers">
+    <path d="M 74 220 L 176 220 L 184 322 L 136 322 L 125 258 L 114 322 L 66 322 Z"
+          fill="#1B2321" stroke="#101514" stroke-width="2.8" stroke-linejoin="round"/>
+  </g>
+  <g inkscape:groupmode="layer" inkscape:label="shirt">
+    <path d="M 58 64 Q 125 46 192 64 L 184 222 Q 125 232 66 222 Z"
+          fill="url(#tealShirt)" stroke="#131B19" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M 94 58 L 112 90 L 125 74 L 138 90 L 156 58" fill="#2EE5A2" opacity="0.28"/>
+    <path d="M 94 58 L 112 90 L 125 74 L 138 90 L 156 58" fill="none" stroke="#131B19" stroke-width="2.6" stroke-linejoin="round"/>
+    <line x1="125" y1="86" x2="125" y2="220" stroke="#131B19" stroke-width="2" opacity="0.4"/>
+    <path d="M 70 112 Q 86 156 78 214" fill="none" stroke="#065340" stroke-width="2.8" opacity="0.5"/>
+    <path d="M 180 112 Q 164 156 172 214" fill="none" stroke="#065340" stroke-width="2.8" opacity="0.5"/>
+  </g>
+</svg>
